@@ -1,5 +1,5 @@
 #include <stdio.h>
 
 int main() {
-  printf("Hello monish kunju\n"); // hello monish eppdi iruka
+  printf("Hello podi kunju nithish \n"); // ennada punda
 }
